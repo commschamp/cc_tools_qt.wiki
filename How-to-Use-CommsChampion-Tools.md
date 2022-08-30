@@ -1,5 +1,5 @@
 # PLUGINS
-The [CommsChampion Tools](https://github.com/commschamp/comms_champion#commschampion-tools) are there to provide consistent environment for binary protocols visualization, traffic monitor and analysis. They are all plugin based. Plugins are used to select I/O socket, protocol definition itself as well as zero or more data filters in between.
+The [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) are there to provide consistent environment for binary protocols visualization, traffic monitor and analysis. They are all plugin based. Plugins are used to select I/O socket, protocol definition itself as well as zero or more data filters in between.
 
 ![image: plugins](image/plugins.png)
 
@@ -13,7 +13,7 @@ The filters may modify the incoming data prior to reporting the result to the fo
 The "mqttsn filter" plugin from the example above is responsible to manage the whole underlying **MQTT-SN** protocol communication while forwarding only received "protocol" relevant data. When the "protocol" plugin generates data to be sent, the "mqttsn filter" wraps it in its internal **PUBLISH** message and forwards the result to the socket to be delivered over the I/O link.
 
 # CC_VIEW
-The main application of the provided [CommsChampion Tools](https://github.com/commschamp/comms_champion#commschampion-tools) is called **cc_view**. It is a GUI application, which allows visual analysis of the exchanged messages. When the application is started, the only available button is in the top left corner. It must be used to select plugins to load:
+The main application of the provided [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) is called **cc_view**. It is a GUI application, which allows visual analysis of the exchanged messages. When the application is started, the only available button is in the top left corner. It must be used to select plugins to load:
 
 ![image: select plugins](image/select_plugins.png)
 
@@ -39,17 +39,17 @@ When both necessary "socket" and "protocol" are selected, the "Apply" button at 
 
 ![image: selected plugins](image/plugins_applied.png)
 
-Depending on the socket type, the connection to the server / device may be required. It is performed by clicking to the <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/connect.png" width=20> button at the top left corner.
+Depending on the socket type, the connection to the server / device may be required. It is performed by clicking to the <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/connect.png" width=20> button at the top left corner.
 
-The top left area is used to display all the messages that have been sent or received. The <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/start.png" width=20> button allows reception of the incoming messages. The "toggle" buttons to the right (<img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/error_log.png" width=20><img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/msg_recv.png" width=20><img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/msg_send.png" width=20>) allow control of what kind of messages to display. They allow to enable / disable display of received and sent messages as well as display of detected garbage input.
+The top left area is used to display all the messages that have been sent or received. The <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/start.png" width=20> button allows reception of the incoming messages. The "toggle" buttons to the right (<img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/error_log.png" width=20><img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/msg_recv.png" width=20><img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/msg_send.png" width=20>) allow control of what kind of messages to display. They allow to enable / disable display of received and sent messages as well as display of detected garbage input.
 
 ![image: messages all](image/messages_all.png)
 
-The bottom left area is used to create and send messages of the protocol. The <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/add.png" width=20> button can be used to create and configure new single message. The <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/add_raw.png" width=20> button can be used to create new message(s) out of raw data dump.
+The bottom left area is used to create and send messages of the protocol. The <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/add.png" width=20> button can be used to create and configure new single message. The <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/add_raw.png" width=20> button can be used to create new message(s) out of raw data dump.
 
 ![image: messages all](image/messages_send.png)
 
-When <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/add.png" width=20> is clicked, new dialog pops up where the selected protocol message can be chosen and values configured.
+When <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/add.png" width=20> is clicked, new dialog pops up where the selected protocol message can be chosen and values configured.
 
 ![image: edit message](image/message_edit.png)
 
@@ -75,7 +75,7 @@ The displayed messages in the top left area, which shows the traffic of the inco
 
 ![image: repeat info](image/msg_timestamp_info.png)
 
-When <img src="https://github.com/commschamp/comms_champion/blob/master/comms_champion/app/cc_view/src/image/add_raw.png" width=20> is clicked, new dialog pops up where it is possible to provide dump of raw data. 
+When <img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/add_raw.png" width=20> is clicked, new dialog pops up where it is possible to provide dump of raw data. 
 
 ![image: rad data dialog](image/raw_data_dialog.png)
 
@@ -102,7 +102,7 @@ When the **cc_view** application is started without any additional parameters, i
 If **default.cfg** file exists, the plugins configuration from this file is loaded. In other words, in order to force loading custom plugins configuration file upon startup by default, save it as **default.cfg** in the one of the listed locations.
 
 ## Visualizing Protocols
-As was mentioned earlier, both "socket" and "protocol" plugins must be selected for the **cc_view** tool to work properly. However, quite often there is only a need to visualize the message out of the available raw data. In this case, no connection to the real device is needed. The [CommsChampion Tools](https://github.com/commschamp/comms_champion#commschampion-tools) provide two dummy sockets. One is "NULL Socket", which drops all the sent messages and does not produce any input. Another one is "Echo Socket", which immediately reports sent data as received one. It can be useful when developing new communication protocol and making sure both "read" and "write" functionalities of the messages are properly implemented.
+As was mentioned earlier, both "socket" and "protocol" plugins must be selected for the **cc_view** tool to work properly. However, quite often there is only a need to visualize the message out of the available raw data. In this case, no connection to the real device is needed. The [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) provide two dummy sockets. One is "NULL Socket", which drops all the sent messages and does not produce any input. Another one is "Echo Socket", which immediately reports sent data as received one. It can be useful when developing new communication protocol and making sure both "read" and "write" functionalities of the messages are properly implemented.
 
 # CC_DUMP
-The [CommsChampion Tools](https://github.com/commschamp/comms_champion#commschampion-tools) provide another application, called **cc_dump**. It can be used to send the messages out of configuration files created by **cc_view** and record all the incoming messages into a file, which can be opened later with **cc_view** for visual analysis.
+The [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) provide another application, called **cc_dump**. It can be used to send the messages out of configuration files created by **cc_view** and record all the incoming messages into a file, which can be opened later with **cc_view** for visual analysis.
