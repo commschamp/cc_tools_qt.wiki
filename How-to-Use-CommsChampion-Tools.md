@@ -97,7 +97,7 @@ When the **cc_view** application is started without any additional parameters, i
 (retrieved using [QStandardPaths::AppDataLocation](http://doc.qt.io/qt-5/qstandardpaths.html#StandardLocation-enum))
     - Windows: `C:\Users\<user_name>\AppData\Roaming\cc_tools_qt`
     - Linux: `/home/<user_name>/.local/share/cc_tools_qt` (depends on setting of **XDG_DATA_HOME** environment variable - see [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html))
-- **share/CommsChampion/** subfolder of the installation path.
+- **share/cc_tools_qt/** subfolder of the installation path.
 
 If **default.cfg** file exists, the plugins configuration from this file is loaded. In other words, in order to force loading custom plugins configuration file upon startup by default, save it as **default.cfg** in the one of the listed locations.
 
