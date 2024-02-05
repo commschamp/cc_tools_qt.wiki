@@ -144,14 +144,25 @@ easy to distinguish between them the comments can be attached to them using the
 
 ![image: message comment dialog](image/message_comment.png)
 
+When the messages exchange is too quick or there are too many messages in the "All Messages" section, it can be
+useful to show / hide particular type of messages. For this purpose
+<img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/filter_advanced.png" width=20>
+button can be used. The filter dialog will pop up.
+
+![image: filter dialog](image/filter_config.png)
+
+To immediately enable / disable filter application the
+<img src="https://github.com/commschamp/cc_tools_qt/blob/master/app/cc_view/src/image/filter_reapply.png" width=20>
+toggle button can be used.
+
 ## Starting CC_VIEW Application
-The **bin** subdirectory contains installed scripts **cc_view.sh** for Linux and **cc_view.bat** for Windows. The scripts set environment variables to appropriate values and start **cc_view(.exe)** executable. The scripts as well as binary itself may receive several command line parameters. Use **-h** option for help. 
+The **bin** subdirectory contains installed application binary. When built under Linux the wrapping script **cc_view.sh** is also installed. The scripts set environment variables to appropriate values and starts **cc_view** executable. The script as well as binary itself may receive several command line parameters. Use **-h** option for help.
 
 When the **cc_view** application is started without any additional parameters, it looks for **default.cfg** file in the following locations (in the listed order):
 - Application Persistent Storage Directory 
 (retrieved using [QStandardPaths::AppDataLocation](http://doc.qt.io/qt-5/qstandardpaths.html#StandardLocation-enum))
     - Windows: `C:\Users\<user_name>\AppData\Roaming\cc_tools_qt`
-    - Linux: `/home/<user_name>/.local/share/cc_tools_qt` (depends on setting of **XDG_DATA_HOME** environment variable - see [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html))
+<!--     - Linux: `/home/<user_name>/.local/share/cc_tools_qt` (depends on setting of **XDG_DATA_HOME** environment variable - see [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html)) -->
 - **share/cc_tools_qt/** subfolder of the installation path.
 
 If **default.cfg** file exists, the plugins configuration from this file is loaded. In other words, in order to force loading custom plugins configuration file upon startup by default, save it as **default.cfg** in the one of the listed locations.
