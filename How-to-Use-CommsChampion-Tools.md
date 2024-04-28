@@ -49,6 +49,11 @@ on the directories where default configuration is expected to be.
 
 ![image: save load plugins](image/plugins_save_load.png)
 
+** SIDE NOTE**: The [cc_tools_qt](https://github.com/commschamp/cc_tools_qt) project
+provides only a basic set of the plugins. Please refer to the
+CommsChampion Ecosystem's [projects page](https://commschamp.github.io/projects/) for
+the full list of the available plugins (developed and stored as separate repositories).
+
 When both necessary "socket" and "protocol" are selected, the "Apply" button at the bottom right becomes available.
 When clicked the selected plugins will be applied and some message control buttons become available. Use tooltips
 to see the meaning of the button as well as keyboard shortcut for the action.
