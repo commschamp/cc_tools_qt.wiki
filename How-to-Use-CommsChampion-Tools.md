@@ -174,6 +174,3 @@ If **default.cfg** file exists, the plugins configuration from this file is load
 
 ## Visualizing Protocols
 As was mentioned earlier, both "socket" and "protocol" plugins must be selected for the **cc_view** tool to work properly. However, quite often there is only a need to visualize the message out of the available raw data. In this case, no connection to the real device is needed. The [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) provide two dummy sockets. One is "NULL Socket", which drops all the sent messages and does not produce any input. Another one is "Echo Socket", which immediately reports sent data as received one. It can be useful when developing new communication protocol and making sure both "read" and "write" functionalities of the messages are properly implemented.
-
-# CC_DUMP
-The [CommsChampion Tools](https://github.com/commschamp/cc_tools_qt) provide another application, called **cc_dump**. It can be used to send the messages out of configuration files created by **cc_view** and record all the incoming messages into a file, which can be opened later with **cc_view** for visual analysis.
